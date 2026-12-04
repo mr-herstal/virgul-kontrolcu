@@ -1,0 +1,23 @@
+Yazmış olduğum eklenti Tamamen ücretsiz yazılımcı dostlarıma destek amaçlı yazmış olduğum bi eklenti dir Test aşamasındadır kesin bilgi vermez kontrol etmekte fayda var bi hata olduğunu düşnüyorsanız Instagram üzerinden bana ulaşım sağlayın
+Instagram=mr.herstal
+
+VIRGÜL KONTROLCÜ (VS CODE EKLENTİSİ) - KURULUM VE KULLANIM REHBERİ
+
+1. KURULUM
+- VS Code'u aç.
+- Sol menüden Eklentiler (Extensions) sekmesine gir (kısayol: Ctrl + Shift + X).
+- Sağ üstteki üç nokta (...) menüsüne tıkla ve "Install from VSIX..." seçeneğini seç.
+- Paylaşılan .vsix uzantılı dosyayı seçip kurulumu tamamla.
+- Eklentinin tam aktif olması için Ctrl + Shift + P tuşlarına bas, "Developer: Reload Window" yazıp Enter'a bas.
+
+2. NASIL ÇALIŞIR?
+- Eklenti tüm programlama dillerinde açık ve düzenlenen kod dosyalarını otomatik tarar.
+- Eksik veya şüpheli virgül tespit ettiğinde:
+  * Kodun üzerinde uyarı/hata işareti (dalgalı çizgi) çıkarır.
+  * Satır ve sütun bilgisiyle birlikte log çıktısı üretir.
+- Virgülü eklediğinde uyarı otomatik olarak temizlenir.
+
+3. ÇIKTI PANELİNİ (OUTPUT) AÇMA
+- Alt panelden "Output" sekmesine geç (kısayol: Ctrl + Shift + U).
+- Sağ üstteki açılır kanal listesinden "Virgül Kontrolcü" seçeneğini seç.
+- İstersen Ctrl + Shift + P -> "Virgül Kontrolcü: Aktif Dosyayı Tara" komutunu çalıştırarak aktif dosyayı anında tarayabilir ve Output panelini otomatik açabilirsin.

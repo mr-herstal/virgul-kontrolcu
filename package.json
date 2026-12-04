@@ -1,0 +1,21 @@
+{
+  "name": "virgul-kontrolcu-evrensel",
+  "displayName": "Virgül Kontrolcü (Tüm Diller)",
+  "description": "Tüm programlama dillerinde olası eksik virgülleri kod üstünde işaretler ve Output paneline yazar.",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "virgulKontrolcu.tara",
+        "title": "Virgül Kontrolcü: Aktif Dosyayı Tara"
+      }
+    ]
+  }
+}
